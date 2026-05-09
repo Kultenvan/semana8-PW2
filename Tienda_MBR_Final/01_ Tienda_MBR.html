@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- ? Diseño responsivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Principal - Empresa de Tecnología Master Boot Record</title>
+    <link rel="stylesheet" href="02_estilo_MBR.css">
+</head>
+
+<body>
+    <div class="layout">
+        <main class="contenedor-servicios">
+            <header>
+                <!-- *Encabezado -->
+                <h1>Empresa de Tecnología Master Boot Record</h1>
+                <!-- *Barra de navegación -->
+                <nav>
+                    <a href="02. Quienes Somos.html"><strong>Quiénes Somos</strong></a>
+                    <a href="03. Ofertas-semanales.html"><strong>Ofertas Semanales</strong></a>
+                    <a href="05. Servicio-cliente.html"><strong>Servicio al Cliente</strong></a>
+                </nav>
+            </header>
+
+            <!-- //?Sección de Catálogo de Productos -->
+            <section>
+                <h2 class="titulo-seccion">Catálogo de <span>Productos</span></h2>
+
+                <!-- * Laptops -->
+                <article class="servicio-card">
+                    <h3>💻 Laptops</h3>
+                    <p>"Potentes laptops para profesionales, diseñadores y gamers"</p>
+                    <!--? Resultados de búsqueda para laptops -->
+                    <div id="busqueda-laptops"></div>
+                </article>
+            </section>
+
+            <!-- //? Pie de Página-->
+            <footer>
+                <p>&copy; 2026 Empresa de Tecnología Master Boot Record. Todos los derechos reservados.</p>
+            </footer>
+        </main>
+
+        <!-- //? Barra lateral-->
+        <aside class="sidebar">
+            <!--?//? Buscador -->
+            <h2 class="titulo-seccion">Buscar</h2>
+            <!--? Boton de buscador -->
+            <input type="search" placeholder="Buscar Catálogo" id="buscador">
+
+            <!-- //? Gestioón de Clientes y Productos -->
+            <h2 class="titulo-seccion"><span>Gestion de <br><strong>Clientes</strong> & <strong>Productos</strong></span></h2>
+            <ul>
+                <li><a href="01_clientes_registro.php">Registrar Cliente</a></li>
+                <li><a href="productos.php">Registrar Producto</a></li>
+            </ul>
+
+            <!-- //? Contacto-->
+            <h2 class="titulo-seccion">Contacto</h2>
+            <p class="contacto-info">
+                <strong>Dirección:</strong> Av. Playa Ancha 860, Valparaíso.<br>
+                <strong>Horario:</strong> Lunes a Viernes 9:00 - 18:00.<br>
+                <strong>Teléfono:</strong> +56 320987564<br>
+                <strong>Email:</strong> contacto@masterbootrecord.cl
+            </p>
+        </aside>
+    </div>
+    <!--?//? Script para funcionalidad de búsqueda -->
+    <script src="03_Tienda_MBR.js"></script>
+</body>
+</html>

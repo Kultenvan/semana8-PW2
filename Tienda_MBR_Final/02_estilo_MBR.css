@@ -1,0 +1,182 @@
+/** ===== CONFIGURACIÓN GENERAL ===== */
+body {
+    background-color: #0f172a;
+    font-family: 'Quintessential', cursive, Arial, sans-serif;
+    color: #e2ecf0;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/** ===== LAYOUT Y CONTENEDORES ===== */
+.layout {
+    display: flex;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contenedor-servicios {
+    background: #1e293b;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    border: 1px solid #334155;
+}
+
+.sidebar {
+    background: #1e293b;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    border: 1px solid #334155;
+    height: fit-content;
+}
+
+/** ===== BUSCADOR ===== */
+#buscador {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #38bdf8;
+    border-radius: 5px;
+    background: #0f172a;
+    color: #e2ecf0;
+    font-size: 1rem;
+    margin-bottom: 16px;
+}
+
+#buscador::placeholder {
+    color: #94a3b8;
+}
+
+#buscador:focus {
+    outline: none;
+    border-color: #7dd3fc;
+    box-shadow: 0 0 5px rgba(56, 189, 248, 0.5);
+}
+
+/** ===== NAVEGACIÓN ===== */
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+/** ===== TÍTULOS ===== */
+h1 {
+    margin-top: 0;
+    color: #38bdf8;
+    text-align: center;
+}
+
+h2 {
+    color: #f8fafc;
+}
+
+h3 {
+    margin-top: 20px;
+    color: #7dd3fc;
+    text-align: center;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #f8fafc;
+    font-size: 1.3rem;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 6px;
+}
+
+.titulo-seccion span {
+    color: #38bdf8;
+}
+
+/** ===== PÁRRAFOS Y TEXTO ===== */
+p {
+    line-height: 1.6;
+    color: #94a3b8;
+    text-align: justify;
+}
+
+strong {
+    color: #f472b6;
+}
+
+a {
+    color: #f472b6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/** ===== TARJETAS DE SERVICIOS ===== */
+.servicio-card {
+    background: #0f172a;
+    margin-bottom: 14px;
+    padding: 12px 8px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.servicio-card h3,
+.servicio-card p {
+    text-align: center;
+}
+
+/** ===== INFORMACIÓN DE CONTACTO ===== */
+.contacto-info {
+    font-size: 0.82rem;
+}
+
+/** ===== FOOTER ===== */
+footer {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    color: #94a3b8;
+}
+
+/* *Estilos para formularios del carrito */
+form {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+form label {
+    display: inline-block;
+    margin-bottom: 5px;
+    color: #f8fafc;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ===== RESPONSIVIDAD ===== */
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .titulo-seccion {
+        font-size: 1.1rem;
+    }
+}
